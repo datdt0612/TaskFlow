@@ -1,0 +1,17 @@
+D:\Project\TaskFlow\TaskFlow.Infrastructure\obj\Debug\net10.0\TaskFlow.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project\TaskFlow\TaskFlow.Infrastructure\obj\Debug\net10.0\TaskFlow.Infrastructure.AssemblyInfoInputs.cache
+D:\Project\TaskFlow\TaskFlow.Infrastructure\obj\Debug\net10.0\TaskFlow.Infrastructure.AssemblyInfo.cs
+D:\Project\TaskFlow\TaskFlow.Infrastructure\obj\Debug\net10.0\TaskFlow.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Project\TaskFlow\TaskFlow.Infrastructure\bin\Debug\net10.0\TaskFlow.Infrastructure.deps.json
+D:\Project\TaskFlow\TaskFlow.Infrastructure\bin\Debug\net10.0\TaskFlow.Infrastructure.runtimeconfig.json
+D:\Project\TaskFlow\TaskFlow.Infrastructure\bin\Debug\net10.0\TaskFlow.Infrastructure.dll
+D:\Project\TaskFlow\TaskFlow.Infrastructure\bin\Debug\net10.0\TaskFlow.Infrastructure.pdb
+D:\Project\TaskFlow\TaskFlow.Infrastructure\bin\Debug\net10.0\TaskFlow.Core.dll
+D:\Project\TaskFlow\TaskFlow.Infrastructure\bin\Debug\net10.0\TaskFlow.Core.pdb
+D:\Project\TaskFlow\TaskFlow.Infrastructure\obj\Debug\net10.0\TaskFlow.Infrastructure.csproj.AssemblyReference.cache
+D:\Project\TaskFlow\TaskFlow.Infrastructure\obj\Debug\net10.0\TaskFlow.635E8F59.Up2Date
+D:\Project\TaskFlow\TaskFlow.Infrastructure\obj\Debug\net10.0\TaskFlow.Infrastructure.dll
+D:\Project\TaskFlow\TaskFlow.Infrastructure\obj\Debug\net10.0\refint\TaskFlow.Infrastructure.dll
+D:\Project\TaskFlow\TaskFlow.Infrastructure\obj\Debug\net10.0\TaskFlow.Infrastructure.pdb
+D:\Project\TaskFlow\TaskFlow.Infrastructure\obj\Debug\net10.0\TaskFlow.Infrastructure.genruntimeconfig.cache
+D:\Project\TaskFlow\TaskFlow.Infrastructure\obj\Debug\net10.0\ref\TaskFlow.Infrastructure.dll
