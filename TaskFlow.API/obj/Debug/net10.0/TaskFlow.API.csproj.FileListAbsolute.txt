@@ -29,9 +29,6 @@ D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\Microsoft.IdentityModel.Token
 D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\Microsoft.OpenApi.dll
 D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\Npgsql.dll
 D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
-D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
-D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
-D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
 D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\TaskFlow.Core.dll
 D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\TaskFlow.Infrastructure.dll
@@ -136,3 +133,5 @@ D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Wor
 D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\Project\TaskFlow\TaskFlow.API\obj\Debug\net10.0\TaskFlow.API.sourcelink.json
+D:\Project\TaskFlow\TaskFlow.API\bin\Debug\net10.0\Scalar.AspNetCore.dll

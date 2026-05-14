@@ -82,3 +82,4 @@ D:\Project\TaskFlow\bin\Debug\net10.0\TaskFlow.Core.dll
 D:\Project\TaskFlow\bin\Debug\net10.0\TaskFlow.Infrastructure.dll
 D:\Project\TaskFlow\bin\Debug\net10.0\TaskFlow.Core.pdb
 D:\Project\TaskFlow\bin\Debug\net10.0\TaskFlow.Infrastructure.pdb
+D:\Project\TaskFlow\obj\Debug\net10.0\TaskFlow.API.sourcelink.json
